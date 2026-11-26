@@ -58,10 +58,11 @@ left: 0;
     transition: all 0.3s ease;
 }
 
-.car-buttons button:hover {
+nav a:hover {
     background-color: red;
     color: white;
-    transform: scale(1.15);
-    box-shadow: 0 0 15px red;
+    transform: scale(1.1);
+    box-shadow: 0 0 12px red;
+    border-radius: 5px;
 }
 
