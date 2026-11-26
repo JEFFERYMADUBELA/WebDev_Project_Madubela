@@ -10,6 +10,8 @@ nav a {
     text-decoration-color: rgb(213, 212, 214);
     padding: 10px;
     color: white;
+    display: flex;
+    flex-direction: column;
 
 }
 h1{
@@ -73,4 +75,10 @@ nav a:hover {
     box-shadow: 0 0 12px red;
     border-radius: 5px;
 }
-
+@media screen and (min-width: 480px) and (max-width: 768px)
+{
+body {
+    background-color: blue;
+    color: white;
+  }
+}
