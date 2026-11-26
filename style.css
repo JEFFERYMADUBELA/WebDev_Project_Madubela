@@ -57,6 +57,14 @@ left: 0;
     cursor: pointer;
     transition: all 0.3s ease;
 }
+nav a {
+    display: inline-block;
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
 
 nav a:hover {
     background-color: red;
