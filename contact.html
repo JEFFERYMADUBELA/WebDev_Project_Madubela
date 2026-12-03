@@ -34,5 +34,21 @@ placeholder="Enter your email address" required>
     <option value="technical-support">Technical Support</option>
 </select>
 
+<script>
+document.querySelector("form").addEventListener("submit", function(event) {
+
+    let phone = document.getElementById("phone").value;
+
+    let phonePattern = /^[0-9+\s()-]{7,20}$/;
+
+    if (!phonePattern.test(phone)) {
+        alert("Please enter a valid phone number.");
+        event.preventDefault();
+    }
+
+});
+</script>
+
+
     </body>
 </html>
