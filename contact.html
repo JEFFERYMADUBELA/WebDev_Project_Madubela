@@ -26,6 +26,17 @@ placeholder="Enter your last name" required><br>
 <input type="email" id="john-email" name="john-email"
 placeholder="Enter your email address" required><br>
 
+<label for="phone">Phone Number:</label>
+<input 
+    type="tel"
+    id="phone"
+    name="phone"
+    placeholder="Enter your phone number"
+    pattern="[0-9+\s()-]{7,20}"
+    required
+><br>
+
+
 <label for="reason">Reason for Inquiry:</label>
 <select id="reason" name="reason" required>
     <option value="">Select a reason</option>
