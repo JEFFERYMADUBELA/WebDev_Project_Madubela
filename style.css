@@ -81,4 +81,16 @@ body {
     background-color: blue;
     color: white;
   }
+
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
 }
